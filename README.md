@@ -3,7 +3,7 @@
 
 Artificial Intelligence (AI) has become an important part of education and professional work, supporting activities such as studying, writing, coding, research, data analysis and content creation.
 
-This project focuses on analyzing AI usage among students and professionals, exploring the tools they use, their purposes, and the perceived impact of AI on productivity, accuracy, satisfaction and time savings. The analysis was carried out using SQL, Python, Power Query and Power BI to create interactive dashboards and present key findings.
+This project focuses on analyzing AI usage among students and professionals, exploring the tools they use, their purposes and the perceived impact of AI on productivity, accuracy, satisfaction and time savings. The analysis was carried out using SQL, Python, Power Query and Power BI to create interactive dashboards and present key findings.
 
 ## Problem Statement
 
@@ -12,9 +12,8 @@ The growing adoption of Artificial Intelligence has raised questions about how i
 The challenge in this project is to explore and interpret these patterns by analyzing survey data and building interactive dashboards that provide insights into AI adoption, tool performance and its perceived value among students and professionals.
 
 ## Data Sourcing
-The dataset was obtained from Kaggle.
-**Dataset:** AI Usage and Impact on Students & Professionals
-
+The dataset was obtained from Kaggle.\
+**Dataset:** AI Usage and Impact on Students & Professionals\
 **Dataset Creator:** **Eisha Tuz Zuhra**\
 **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/eishatuzzuhra/ai-usage-and-impact-on-students-and-professionals/data)\
 **Records:** 288 respondents in the final dashboard analysis.
@@ -84,6 +83,7 @@ Key DAX measures were created to monitor AI usage and user-reported outcomes:
 The Power BI report consists of three interactive dashboard pages.
 
 ## Page 1: AI Adoption – Who Uses AI the Most?
+<img width="1101" height="546" alt="AI Adoption" src="https://github.com/user-attachments/assets/bbca463a-5d7e-4bce-b8ed-37f864212da4" />
 
 **KPI Cards:**
 
@@ -103,6 +103,7 @@ The Power BI report consists of three interactive dashboard pages.
 - Gender Distribution
   
 ## Page 2: AI Tool Performance – Which Tools Deliver Better User-Reported Results?
+<img width="1098" height="546" alt="AI Tool Performance" src="https://github.com/user-attachments/assets/fd5fc501-f4dc-41f7-9265-b881c065724d" />
 
 **KPI Cards:**
 
@@ -121,6 +122,7 @@ The Power BI report consists of three interactive dashboard pages.
 - Total Recommendations by AI Tool
   
 ## Page 3: AI Value – Productivity, Income & Cost
+<img width="1096" height="549" alt="AI Value" src="https://github.com/user-attachments/assets/61bc0a90-24e8-480e-a990-c9a7b798dc20" />
 
 **KPI Cards:**
 - Average Monthly Income
@@ -141,8 +143,8 @@ The Power BI report consists of three interactive dashboard pages.
   
 ## Insights and Findings
 
-The dataset comprises 288 respondents, including 151 students and 137 professionals.\
-The average age is approximately 30 years, while average daily AI usage is 2.94 hours.
+The dataset comprises **288** respondents, including **151** students and **137** professionals.\
+The average age is approximately **30** years, while average daily AI usage is **2.94** hours.
 
 **AI Adoption Analysis**
 
@@ -155,10 +157,11 @@ Male respondents account for **52.35%** of the dataset, while female respondents
 **AI Tool Performance Analysis**
 
 **Grammarly** records the highest average accuracy rating at **3.98**, followed by DeepSeek at **3.8**.\
-**Deepseek** records the highest average productivity score at **5.5**.\
+**Microsoft Copilot** and **DeepSeek** record the highest average productivity score at **5.5**.\
 **Microsoft Copilot** and **DeepSeek** record the highest average weekly time saved at **6.6 hours**.\
 **DeepSeek** records the highest average daily usage at **3.8 hours**.\
-**ChatGPT** is the most recommended AI Tool, with **69** responses.
+**ChatGPT** is the most recommended AI Tool, with **42.6** of Yes responses.\
+**Claude** records the highest monthly AI cost averaging at **14.1**
 
 **AI Value Analysis**
 
@@ -171,16 +174,14 @@ The scatter charts do not show a clear, consistent relationship between monthly 
 ## Recommendations
 
 1. Educational institutions and organizations should encourage responsible AI adoption and provide guidance on effective AI use.
-2. Users should select AI tools based on their specific needs, reported performance, and affordability.
+2. Users should select AI tools based on their specific needs, reported performance and affordability.
 3. Students and professionals should evaluate whether AI tools genuinely improve their workflows and save time.
-4. AI developers should continue improving tool accuracy, usability, and affordability.
-5. Further research using larger and more representative datasets could provide deeper insights into AI adoption and its impact.
+4. Further research using larger and more representative datasets could provide deeper insights into AI adoption and its impact.
    
 ## Conclusion
 This analysis provides an overview of how students and professionals use AI tools and how they perceive their impact on productivity, accuracy, satisfaction, and time savings.\
 The findings highlight differences in AI adoption across age groups, education levels, professional fields and usage purposes. They also reveal variations in reported performance and costs across AI tools.
 
-Overall, this project demonstrates how SQL, Python, Power Query and Power BI can be used to clean, transform, analyze, and visualize data to generate meaningful insights into AI usage and its perceived impact.
 The findings are based on self-reported survey responses and do not establish causal relationships between AI usage and productivity.
 
 ## Author
