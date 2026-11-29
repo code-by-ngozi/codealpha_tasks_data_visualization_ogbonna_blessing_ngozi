@@ -3,7 +3,9 @@
 
 Artificial Intelligence (AI) has become an important part of education and professional work, supporting activities such as studying, writing, coding, research, data analysis and content creation.
 
-This project focuses on analyzing AI usage among students and professionals, exploring the tools they use, their purposes and the perceived impact of AI on productivity, accuracy, satisfaction and time savings. The analysis was carried out using SQL, Python, Power Query and Power BI to create interactive dashboards and present key findings.
+This project focuses on analyzing AI usage among students and professionals, exploring the tools they use, their purposes and the perceived impact of AI on productivity, accuracy, satisfaction and time savings.
+
+The analysis was carried out using SQL, Python, Power Query and Power BI to create interactive dashboards and present key findings.
 
 ## Problem Statement
 
